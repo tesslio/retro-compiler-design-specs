@@ -1,8 +1,8 @@
 {
-  "name": "piyazhehadziz/retro-compiler-design-system",
+  "name": "tesslio/retro-compiler-design-system",
   "version": "1.0.0",
   "docs": "index.md",
-  "describes": "pkg:github/piyazhehadziz/retro-compiler-design-system",
+  "describes": "pkg:github/tesslio/retro-compiler-design-specs",
   "summary": "Terminal-inspired design system with phosphor colors and CRT effects",
   "private": true
 }
