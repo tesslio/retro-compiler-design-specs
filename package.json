@@ -1,0 +1,34 @@
+{
+  "name": "@your-username/retro-compiler-design-system",
+  "version": "1.0.0",
+  "description": "Terminal-inspired design system with greyish-green phosphor colors, monospace typography, ASCII borders, and authentic CRT screen effects",
+  "main": "index.js",
+  "type": "module",
+  "keywords": [
+    "tessl",
+    "design-system",
+    "retro",
+    "terminal",
+    "crt",
+    "phosphor-green",
+    "ascii-borders",
+    "monospace"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/retro-compiler-design-system.git"
+  },
+  "homepage": "https://github.com/your-username/retro-compiler-design-system#readme",
+  "files": [
+    ".tessl/**/*",
+    "tile.json",
+    "index.md",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "styled-components": ">=6.0.0"
+  }
+}
